@@ -1,0 +1,10 @@
+Options +FollowSymLinks -MultiViews
+RewriteEngine On
+
+# Dacă fișierul cerut există fizic (imagini, css, chiar și index.php), servește-l direct
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Orice altceva (ex: /contact) trimite în folderul pages/contact.php
+RewriteRule ^([a-zA-Z0-9_-]+)/?$ pages/$1.php [L,QSA]
