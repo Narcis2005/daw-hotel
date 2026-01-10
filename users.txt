@@ -1,0 +1,11 @@
+Admin
+email: admin@hotel.ro
+parola: admin@hotel.ro
+
+Staff:
+email: staff@hotel.ro
+parola: staff@hotel.ro
+
+Client:
+email: client@hotel.ro
+parola: client@hotel.ro
