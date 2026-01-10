@@ -1,0 +1,41 @@
+.hover-scale {
+  transition: transform 0.2s;
+}
+
+.hover-scale:hover {
+  transform: translateY(-5px);
+  border-color: #0d6efd;
+}
+
+.hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("/assets/images/hotel-banner.jpg") no-repeat center center;
+  background-size: cover;
+  min-height: 450px;
+}
+
+footer > div {
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+.camere-filtre {
+  top: 20px;
+  z-index: 1;
+}
+
+.imagine-camera-rezervare {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+}
+
+.imagine-rezervarile-mele {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+}

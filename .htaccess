@@ -1,10 +1,19 @@
 Options +FollowSymLinks -MultiViews
 RewriteEngine On
+RewriteBase /
 
-# Dacă fișierul cerut există fizic (imagini, css, chiar și index.php), servește-l direct
-RewriteCond %{REQUEST_FILENAME} -f
+<Files .env>
+    Order allow,deny
+    Deny from all
+</Files>
+
+RewriteCond %{REQUEST_FILENAME} -f [OR]
 RewriteCond %{REQUEST_FILENAME} -d
 RewriteRule ^ - [L]
 
-# Orice altceva (ex: /contact) trimite în folderul pages/contact.php
+RewriteRule ^admin/([a-zA-Z0-9_-]+)/?$ pages/admin/$1.php [L,QSA]
+
+# Transformă /contact -> pages/contact.php
 RewriteRule ^([a-zA-Z0-9_-]+)/?$ pages/$1.php [L,QSA]
+
+ErrorDocument 404 /pages/404.php
