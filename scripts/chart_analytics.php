@@ -48,7 +48,7 @@ $p1->SetCenter(0.5);
 $p1->SetLegends($labels);
 $graph->legend->Pos(.088, 0.9);
 
-$graph->Add(aObj: $p1);
+$graph->Add($p1);
 
 
 $graph->Stroke();
